@@ -1,15 +1,32 @@
 # 01-websockets-bases
 
-To install dependencies:
+Servidor WebSocket mínimo con Bun.
+
+## Stack
+
+- Bun
+- TypeScript
+
+## Arquitectura
+
+- `Bun.serve` con handlers `open`/`message`/`close`.
+
+### Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `src/index.ts` | Servidor completo |
+
+## Puesta en marcha
 
 ```bash
 bun install
+bun run dev
 ```
 
-To run:
+## Scripts
 
-```bash
-bun run index.ts
-```
-
-This project was created using `bun init` in bun v1.3.9. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+| Comando | Ejecuta |
+|---|---|
+| `bun run start` | `bun src/index.ts` |
+| `bun run dev` | `bun --hot src/index.ts` |
